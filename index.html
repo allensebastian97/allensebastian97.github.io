@@ -52,7 +52,6 @@
       color: var(--forest);
     }
     p { margin: 1rem 0 0; max-width: 49ch; color: var(--charcoal); font-size: 1.03rem; line-height: 1.62; }
-    .intro { color: var(--charcoal); font-size: clamp(1.13rem, 1.48vw, 1.35rem); line-height: 1.48; }
     nav {
       margin-top: 1.8rem; padding-top: .5rem; border-top: 1px solid #a89062;
       display: flex; flex-wrap: wrap; gap: .15rem 1.65rem;
@@ -92,9 +91,8 @@
       font: normal clamp(1.7rem, 2.5vw, 2.55rem)/1.15 Baskerville, Georgia, serif;
       letter-spacing: -.035em;
     }
-    .topic { grid-column: 1; margin-top: .5rem; font-size: .98rem; line-height: 1.45; }
     .toggle {
-      grid-column: 2; grid-row: 1 / span 2;
+      grid-column: 2; grid-row: 1;
       position: relative; width: 1.1rem; height: 1.1rem; color: var(--brass);
     }
     .toggle::before, .toggle::after {
@@ -117,7 +115,6 @@
     <main>
       <section aria-labelledby="greeting">
         <h1 id="greeting"><span class="greeting">Hi, I’m</span> <span class="name">Allen.</span></h1>
-        <p class="intro">I’m a technical product manager with six years of experience across AI infrastructure, cloud platforms, and distributed data products.</p>
         <nav aria-label="My profiles">
           <a href="https://github.com/allensebastian97">GitHub <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/allen-sebastian/">LinkedIn <span aria-hidden="true">↗</span></a>
@@ -129,26 +126,23 @@
         <details>
           <summary>
             <span class="role">NVIDIA</span>
-            <span class="topic">Building toward self-healing GPU clusters.</span>
             <span class="toggle" aria-hidden="true"></span>
           </summary>
-          <p>I use AI agents to improve scheduling, GPU utilization, and goodput across Kubernetes and Slurm.</p>
+          <p>I work on GPU clusters. Lately I’ve been looking at how AI agents can help them recover when something goes wrong.</p>
         </details>
         <details>
           <summary>
             <span class="role">Airmeet</span>
-            <span class="topic">I helped shape an early virtual events product.</span>
             <span class="toggle" aria-hidden="true"></span>
           </summary>
-          <p>Airmeet was my first product role. I sold the product and handled customer support, so I heard both what event organizers wanted and where they got stuck. I used those conversations to write product requirements for the team.</p>
+          <p>Airmeet was my first product job. I took sales calls, answered support questions, and wrote up what event organizers needed.</p>
         </details>
         <details>
           <summary>
             <span class="role">The Product Folks</span>
-            <span class="topic">I created Product Teardown for aspiring product managers.</span>
             <span class="toggle" aria-hidden="true"></span>
           </summary>
-          <p>Companies brought us real product problems, and participants made a case for how they’d solve them. Practicing product managers judged the submissions. Winners earned interviews, giving engineers a way to show how they thought about product before they had a PM title.</p>
+          <p>I started Product Teardown. Companies shared a product question, people took a crack at it, and product managers gave feedback.</p>
         </details>
       </section>
     </main>
