@@ -3,40 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#22382e">
+  <meta name="theme-color" content="#e9d2a1">
   <meta name="description" content="Allen Sebastian is a technical product manager working on AI infrastructure, cloud platforms, and distributed data products.">
   <title>Allen Sebastian</title>
   <style>
     :root {
-      color-scheme: dark;
-      --ivory: #f4efdf;
-      --brass: #bea477;
+      color-scheme: light;
+      --sand: #e9d2a1;
+      --brass: #705017;
       --walnut: #5a4032;
-      --forest: #22382e;
+      --forest: #006546;
       --charcoal: #202421;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: var(--forest);
-      color: var(--ivory);
+      background: var(--sand);
+      color: var(--charcoal);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: radial-gradient(ellipse at 78% 25%, #364c3d, transparent 55%),
-                  linear-gradient(135deg, var(--forest) 38%, #1c3027);
+      background: linear-gradient(105deg, rgb(249 233 198 / 82%), rgb(249 233 198 / 42%)),
+                  url("sand-and-sky.webp") center / cover, var(--sand);
     }
     .page {
       min-height: 100vh;
       min-height: 100svh;
       display: grid;
-      align-content: center;
+      align-content: start;
       max-width: 88rem;
       margin: auto;
-      padding: clamp(2.25rem, 6vw, 6rem);
+      padding: clamp(5rem, 22vh, 13rem) clamp(2.25rem, 6vw, 6rem) 4rem;
     }
     main {
       display: grid;
       grid-template-columns: minmax(0, .97fr) minmax(0, 1.1fr);
-      align-items: center;
+      align-items: start;
       gap: clamp(2.5rem, 6vw, 6rem);
     }
     h1 { margin: 0 0 1.7rem; font-weight: 400; line-height: 1; }
@@ -49,28 +49,61 @@
       display: block;
       font: normal clamp(4.8rem, 8.4vw, 8.25rem)/.92 "Baskerville", "Palatino Linotype", Georgia, serif;
       letter-spacing: -.05em;
+      color: var(--forest);
     }
-    p { margin: 1rem 0 0; max-width: 49ch; color: #d4d9cc; font-size: 1.03rem; line-height: 1.62; }
-    .intro { color: var(--ivory); font-size: clamp(1.13rem, 1.48vw, 1.35rem); line-height: 1.48; }
+    p { margin: 1rem 0 0; max-width: 49ch; color: var(--charcoal); font-size: 1.03rem; line-height: 1.62; }
+    .intro { color: var(--charcoal); font-size: clamp(1.13rem, 1.48vw, 1.35rem); line-height: 1.48; }
     nav {
-      margin-top: 1.8rem; padding-top: .5rem; border-top: 1px solid #778069;
+      margin-top: 1.8rem; padding-top: .5rem; border-top: 1px solid #a89062;
       display: flex; flex-wrap: wrap; gap: .15rem 1.65rem;
     }
     a {
       display: inline-flex; align-items: center; gap: .45rem; min-height: 44px;
-      color: var(--ivory); font-size: .95rem; font-weight: 550; text-decoration: none;
+      color: var(--forest); font-size: .95rem; font-weight: 550; text-decoration: none;
     }
     a span { color: var(--brass); }
     a:hover { text-decoration: underline; text-underline-offset: .27em; }
     a:focus-visible { outline: 2px solid var(--brass); outline-offset: 4px; }
-    figure {
-      margin: 0; padding: clamp(.65rem, 1.6vw, 1.65rem);
-      background: var(--charcoal);
-      border: clamp(.55rem, 1.1vw, 1rem) solid var(--walnut);
-      border-color: #735744 var(--walnut) #433229 #644937;
-      box-shadow: inset 0 0 0 1px #aa9167, 0 1.25rem 2rem -1rem #101b16;
+    .experience h2 {
+      margin: 0 0 1.1rem;
+      color: var(--walnut);
+      font-size: .85rem;
+      font-weight: 600;
+      letter-spacing: .08em;
     }
-    img { display: block; width: 100%; height: auto; }
+    details { border-top: 1px solid #a89062; }
+    details:last-child { border-bottom: 1px solid #a89062; }
+    summary {
+      min-height: 4.8rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-content: center;
+      align-items: center;
+      column-gap: 1rem;
+      padding: 1.15rem .1rem;
+      cursor: pointer;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+    summary:hover .role { text-decoration: underline; text-underline-offset: .16em; text-decoration-thickness: 1px; }
+    .role {
+      color: var(--forest);
+      font: normal clamp(1.7rem, 2.5vw, 2.55rem)/1.15 Baskerville, Georgia, serif;
+      letter-spacing: -.035em;
+    }
+    .topic { grid-column: 1; margin-top: .5rem; font-size: .98rem; line-height: 1.45; }
+    .toggle {
+      grid-column: 2; grid-row: 1 / span 2;
+      position: relative; width: 1.1rem; height: 1.1rem; color: var(--brass);
+    }
+    .toggle::before, .toggle::after {
+      content: ""; position: absolute; inset: 50% 0 auto;
+      border-top: 1.5px solid currentColor;
+    }
+    .toggle::after { transform: rotate(90deg); }
+    details[open] .toggle::after { display: none; }
+    details p { margin: 0 0 1.35rem; max-width: 46ch; }
     @media (max-width: 760px) {
       .page { padding: 2.6rem clamp(1.35rem, 5vw, 2.5rem); }
       main { grid-template-columns: 1fr; gap: 2rem; max-width: 36rem; margin: auto; }
@@ -85,17 +118,39 @@
       <section aria-labelledby="greeting">
         <h1 id="greeting"><span class="greeting">Hi, I’m</span> <span class="name">Allen.</span></h1>
         <p class="intro">I’m a technical product manager with six years of experience across AI infrastructure, cloud platforms, and distributed data products.</p>
-        <p>I’m working on making GPU clusters for AI workloads self-healing. I use AI agents to improve scheduling, GPU utilization, and goodput across Kubernetes and Slurm.</p>
         <nav aria-label="My profiles">
           <a href="https://github.com/allensebastian97">GitHub <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/allen-sebastian/">LinkedIn <span aria-hidden="true">↗</span></a>
           <a href="https://x.com/oi_allen">X <span aria-hidden="true">↗</span></a>
         </nav>
       </section>
-      <figure aria-label="Bay painting">
-        <img src="forest-bay.webp?v=2" width="1080" height="900"
-             alt="Brass light on still water beneath forest-green headlands and an ivory sky.">
-      </figure>
+      <section class="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <details>
+          <summary>
+            <span class="role">NVIDIA</span>
+            <span class="topic">Building toward self-healing GPU clusters.</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <p>I use AI agents to improve scheduling, GPU utilization, and goodput across Kubernetes and Slurm.</p>
+        </details>
+        <details>
+          <summary>
+            <span class="role">Airmeet</span>
+            <span class="topic">I helped shape an early virtual events product.</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Airmeet was my first product role. I sold the product and handled customer support, so I heard both what event organizers wanted and where they got stuck. I used those conversations to write product requirements for the team.</p>
+        </details>
+        <details>
+          <summary>
+            <span class="role">The Product Folks</span>
+            <span class="topic">I created Product Teardown for aspiring product managers.</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Companies brought us real product problems, and participants made a case for how they’d solve them. Practicing product managers judged the submissions. Winners earned interviews, giving engineers a way to show how they thought about product before they had a PM title.</p>
+        </details>
+      </section>
     </main>
   </div>
 </body>
