@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f4eb">
-  <meta name="description" content="Allen Sebastian on products, Python, and playing keys.">
+  <meta name="description" content="Allen Sebastian is a technical product manager working on AI infrastructure, cloud platforms, and distributed data products.">
   <title>Allen Sebastian</title>
   <style>
     :root {
@@ -20,18 +20,6 @@
     * { box-sizing: border-box; }
     body { margin: 0; }
     .page { max-width: 76rem; margin: auto; padding: 0 clamp(1.25rem, 6vw, 5rem); }
-    header {
-      display: flex; align-items: center; gap: .8rem;
-      padding: 1.7rem 0; border-bottom: 1px solid var(--rule);
-      font-size: 1rem; font-weight: 650; letter-spacing: -.025em;
-    }
-    .mark {
-      display: inline-flex; align-items: end; gap: 3px;
-      height: 22px; transform: skew(-13deg); margin-inline: 3px;
-    }
-    .mark i { background: var(--accent); width: 4px; height: 70%; }
-    .mark i:nth-child(2) { height: 100%; }
-    .mark i:nth-child(3) { height: 48%; }
     main {
       display: grid; grid-template-columns: 1.2fr 1fr; align-items: center;
       gap: clamp(2rem, 6vw, 6rem); padding: clamp(4rem, 10vw, 9rem) 0;
@@ -42,7 +30,8 @@
       letter-spacing: -.066em;
     }
     h1 em { color: var(--accent); font-weight: normal; }
-    p { max-width: 33ch; margin: 1.65rem 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.55; }
+    p { max-width: 47ch; margin: 1rem 0; font-size: 1.05rem; line-height: 1.55; }
+    .intro { margin-top: 1.65rem; font-size: clamp(1.15rem, 1.8vw, 1.35rem); }
     nav { display: flex; flex-wrap: wrap; gap: .4rem 1.35rem; }
     a {
       display: inline-flex; align-items: center; gap: .3rem; min-height: 44px;
@@ -51,62 +40,27 @@
     }
     a:hover { color: var(--accent); }
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    .print {
-      position: relative; overflow: hidden; isolation: isolate;
-      width: 100%; aspect-ratio: 6 / 5; background: #174c44;
-    }
-    .sun {
-      position: absolute; width: 40%; aspect-ratio: 1; border-radius: 50%;
-      top: 10%; right: 11%; background: #ff976b;
-    }
-    .staff {
-      position: absolute; inset: 16% 0 auto; height: 24%;
-      background: repeating-linear-gradient(0deg, transparent 0 calc(20% - 1px), #b8d3ac 20%);
-      transform: rotate(-12deg) scaleX(1.12);
-    }
-    .keys {
-      position: absolute; display: flex; gap: 2px; inset: 53% -16% -17%;
-      padding-top: 8px; background: #10322f; border-top: 5px solid #ed865c;
-      transform: rotate(-12deg);
-    }
-    .keys i { position: relative; flex: 1; background: #f4e6c5; }
-    .keys .sharp::after {
-      content: ""; position: absolute; z-index: 1; left: 72%; top: 0;
-      width: 60%; height: 59%; background: #122f2d; border-radius: 0 0 2px 2px;
-    }
+    .painting { display: block; width: 100%; height: auto; }
     @media (max-width: 700px) {
       main { grid-template-columns: 1fr; padding: 3rem 0 2rem; gap: 2rem; }
-      .print { aspect-ratio: 1.9; }
-      header { padding: 1.1rem 0; }
     }
   </style>
 </head>
 <body>
   <div class="page">
-    <header>
-      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
-      Allen Sebastian
-    </header>
     <main>
       <section aria-labelledby="greeting">
         <h1 id="greeting">Hi, I’m <em>Allen.</em></h1>
-        <p>I’m curious about what makes a good product. I write Python and play keys.</p>
+        <p class="intro">I’m a technical product manager with six years of experience across AI infrastructure, cloud platforms, and distributed data products.</p>
+        <p>My focus is GPU clusters. I use customer feedback and data to set priorities, then work with engineers to improve scheduling, GPU utilization, and goodput across Kubernetes and Slurm.</p>
         <nav aria-label="My profiles">
           <a href="https://github.com/allensebastian97">GitHub <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/allen-sebastian/">LinkedIn <span aria-hidden="true">↗</span></a>
           <a href="https://x.com/oi_allen">X <span aria-hidden="true">↗</span></a>
         </nav>
       </section>
-      <div class="print" aria-hidden="true">
-        <div class="sun"></div>
-        <div class="staff"></div>
-        <div class="keys">
-          <i class="sharp"></i><i class="sharp"></i><i></i><i class="sharp"></i>
-          <i class="sharp"></i><i class="sharp"></i><i></i><i class="sharp"></i>
-          <i class="sharp"></i><i></i><i class="sharp"></i><i class="sharp"></i>
-          <i class="sharp"></i><i></i>
-        </div>
-      </div>
+      <img class="painting" src="coastal-inlet.webp" width="960" height="800"
+           alt="Coral light on a quiet inlet between deep teal headlands.">
     </main>
   </div>
 </body>
